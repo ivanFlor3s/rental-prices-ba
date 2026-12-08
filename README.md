@@ -125,6 +125,8 @@ recent_logs = result_logger.get_latest_logs(limit=5)
 
 ## Arquitectura y Componentes
 
+Para ver el diseño completo del pipeline híbrido (**PostgreSQL + Pandas + MongoDB + Next.js**), consulta [docs/architecture.md](docs/architecture.md).
+
 ### Capa de Dominio
 
 -   **Entities**: `Department`, `Neighborhood`, `ScrappingResult`
